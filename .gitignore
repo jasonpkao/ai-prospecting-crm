@@ -1,0 +1,15 @@
+# This repo is documentation only. Real data must never be added.
+.env
+.env.*
+!.env.example
+*.xlsx
+*.xls
+data/
+output/
+exports/
+backups/
+*.log
+.DS_Store
+# any CSV except the fictional example
+*.csv
+!examples/fictional-leads.csv
