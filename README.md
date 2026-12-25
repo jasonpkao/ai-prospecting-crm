@@ -6,6 +6,17 @@ The goal is a small, honest outbound pipeline for a two-person team: AI does the
 
 > **How this is being built:** I am not a software engineer by background. I designed the process, the lead data contract, the status model and the review rules. Research is done with an AI research assistant, and the CRM is built with AI coding agents (Claude Code for the app, Codex for coordination and data-quality checks).
 
+
+## Repository scope and handoff
+
+This is the public design portfolio repository. Operational records, application code, credentials and real user data are maintained separately in private workspaces. This repository is not an automatically synchronized production mirror.
+
+- Start with this README for purpose, architecture, setup and limitations. Check the relevant Issue and open PR before editing.
+- Use Issues for specific goals, owners, acceptance criteria and next steps. A PR records the change, validation evidence, limitations and follow-up.
+- When refreshing public examples, record the source version and review date without publishing private repository names, addresses, records or credentials. Use synthetic examples.
+- Documentation, code review, deployment and live acceptance are separate milestones. Existing descriptions of live use are historical project reports, not a health check performed by this documentation update.
+- Scope review: 2026-12-25. This update changes documentation only; no application tests, deployment or live service validation were performed.
+
 ## Pipeline
 
 ```mermaid
